@@ -1,7 +1,7 @@
 ---
 # defaults file for opam
 opam_mirror: https://github.com/ocaml/opam/releases/download
-opam_ver: 2.3.0
+opam_ver: 2.6.1
 opam_os_map:
   Linux: linux
   Darwin: macos
@@ -161,3 +161,178 @@ opam_checksums:
     x86_64-openbsd: sha256:b17b921714881143b0e379b9b91326a94fc66441782814a0a83ad97981f952fd
     # https://github.com/ocaml/opam/releases/download/2.3.0/opam-2.3.0-x86_64-windows.exe
     x86_64-windows: sha256:925e7059ae6e5aefae729dd8ea66cd92b21450b50d8e6564d185443e41c1cd84
+  '2.4.0':
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-arm64-linux
+    arm64-linux: sha256:ff9e3c06d2387c76d66725710238f5024f4b3a54567e8ed21670a2e583571d41
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-armhf-linux
+    armhf-linux: sha256:a03898df4ed54d14c42f77673da660d14818583f02c9f26d477e001173d56d53
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-i686-linux
+    i686-linux: sha256:18cc1b656de646cac760c92f596368bdd5c395b944840ee9efee54714af4b4a9
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-ppc64le-linux
+    ppc64le-linux: sha256:f5b51e70767c001df7dd562dfa1108584e7d25204ebb00871b66ea6c8c50e11d
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-riscv64-linux
+    riscv64-linux: sha256:a248f0ebfdf4bd4a19be788e7132fb1f826fb4fb4568376412e68df51785f400
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-s390x-linux
+    s390x-linux: sha256:be461f25087b58df677fc3eb30bbb078e76b3d1dcd850cac0a783a826467cace
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-x86_64-linux
+    x86_64-linux: sha256:0e3e3af7e73d07e5a33e928e70e2ee1080673b26d34c146c56e1325e531505eb
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-arm64-macos
+    arm64-macos: sha256:89e022e9d3843181e97306c209d3f64a28f1f2da2cba10157866d491a5f666f4
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-x86_64-netbsd
+    x86_64-netbsd: sha256:56b77e3b18ec880f0265847771879b0d0c8321ee5af60e86b2797adcec0f3d89
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-x86_64-macos
+    x86_64-macos: sha256:ebf63e64f6f07c4b4ebe5bc933004646c1c3f491201364688779232f3af78a26
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-x86_64-openbsd
+    x86_64-openbsd: sha256:b2a44398c4ce74c76bca7594aa21f33a056f2aae0921c5486b89c8a001aa79bd
+    # https://github.com/ocaml/opam/releases/download/2.4.0/opam-2.4.0-x86_64-windows.exe
+    x86_64-windows: sha256:fb95167951efc4c7b195a8f50269b591f8227f171731fd081a30d5f2f7601a3f
+  '2.4.1':
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-arm64-linux
+    arm64-linux: sha256:627894846d728bfeb3192d5cfa7d7ff671a7eaa9a1e77ece015a1bd1a8faa933
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-armhf-linux
+    armhf-linux: sha256:b4891a81178f2b63067277d709060c24cabf4ebee485d1abeea8b9b38ee22fb7
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-i686-linux
+    i686-linux: sha256:36454c1d3e3bf97d86ec9b9b06e6bde45c0573c3d2322592df478fe26640d1fe
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-ppc64le-linux
+    ppc64le-linux: sha256:8b887c4d76b6d2c9d50d4d5d13c75f48277c70a1f24fe106f8f1adbc8883ca31
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-riscv64-linux
+    riscv64-linux: sha256:d67f26c1c7656181ab1260f5a1d43475e67f6baf4667a3684d2241c3853f20cc
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-s390x-linux
+    s390x-linux: sha256:1245332b1c6f268f0d58c4d5c8f16e3752cc6dffba34ae342ee117327776e63b
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-x86_64-linux
+    x86_64-linux: sha256:30da8eb20c8f4cfd3818db867d85f26df1ca5ca27cb25910c0235c5a02e12d3b
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-arm64-macos
+    arm64-macos: sha256:c595fec2e34368e263869738de84bfae3b733b27fb2a5045b7a8dd8b466c99f6
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-x86_64-netbsd
+    x86_64-netbsd: sha256:01ccd43d1f493c4d1cb060390e59e84dc475cc771d73552b42c0230764141a7e
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-x86_64-macos
+    x86_64-macos: sha256:88ac1a1bd6f91dbac205579bcb156ebcdf0675c46d05c0f9bb1128d9ff7efbcd
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-x86_64-openbsd
+    x86_64-openbsd: sha256:d031762e0934a3d4e9c7a6b7db1b5e8bc8f6a36cbee94264feda54504df66933
+    # https://github.com/ocaml/opam/releases/download/2.4.1/opam-2.4.1-x86_64-windows.exe
+    x86_64-windows: sha256:72dbcc40dc5e2bb9185f444fd125d2fa0899c4d069652be01647a3a3b8be8fa8
+  '2.5.0':
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-arm64-linux
+    arm64-linux: sha256:1ba30200cf9ee085210f45c4a32e51c6a894af790208470b7ca04cb2b2cc97bb
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-armhf-linux
+    armhf-linux: sha256:012af65a484b462f5089d2dd48256982e73fb644b2a0bac10eb6f5018ed5cebe
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-i686-linux
+    i686-linux: sha256:c888532ab3b1fb9a30c98155d67d818e3f5b197164096c3bdae93e8b70999366
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-ppc64le-linux
+    ppc64le-linux: sha256:da144da5f0aa82c694e8836db488dcc88b3c95adcebc8dee3cfff1af2082415f
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-riscv64-linux
+    riscv64-linux: sha256:4561529c7242f2628823d4a3454530333a0ff6923957d1f84402b629bc9f4cf7
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-s390x-linux
+    s390x-linux: sha256:95d2d8ca1cbde27ae1f9dde794834b78365d67ed8ed807062cfc42ef51e7f1ec
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-x86_64-linux
+    x86_64-linux: sha256:7aae51da01a66666c8733130852c2c00546eff486effb0999b78145cb75aee74
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-arm64-macos
+    arm64-macos: sha256:26779a540917ab742808fc78c8b24f2254ca7c090c6b57effa257162b60de26d
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-x86_64-netbsd
+    x86_64-netbsd: sha256:fde5019dafb4f0c349e4d4de52c204f7e5450f0f039cc8526e15f28f98733002
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-x86_64-macos
+    x86_64-macos: sha256:250d7abba4c83d32a7ab0745eae3fdf9137837ee9b678ae2fbba11ebde51d313
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-x86_64-openbsd
+    x86_64-openbsd: sha256:5e45943c1320a637af887287d291a0c14646495fa115193b4c455a306136ff2c
+    # https://github.com/ocaml/opam/releases/download/2.5.0/opam-2.5.0-x86_64-windows.exe
+    x86_64-windows: sha256:bb2f4fc1d13ea1ff66d8263c5c0f04412d0225030ed9ef5445d11f3d07b2f379
+  '2.5.1':
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-arm64-linux
+    arm64-linux: sha256:fab63e2a594afeb0acc2cbc3f796d365a0ee1d55447d1dd4104f2ea2dbd9a0d3
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-armhf-linux
+    armhf-linux: sha256:d89071465d4baf8800f9f2a0b1780e2cf412996ccc9dae797339ef93c0b3d722
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-i686-linux
+    i686-linux: sha256:4792f1d2a6180b764a0abebbba8ccd91bf5d3f94c7819d633d7bd3dfdf460625
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-ppc64le-linux
+    ppc64le-linux: sha256:d816af470565f8079ecfde6dbcda12f03af8dd6d438c51a072eb98eff28e46fd
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-riscv64-linux
+    riscv64-linux: sha256:8ca292a2808bef0f938e2d679e499228fbd88d0ab3d7407b9a8e277ab2c98c2c
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-s390x-linux
+    s390x-linux: sha256:4dfbf4dfdba7bac15023a6f6bb44d5799209bc26d5c322a3dbbdc27d58964548
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-x86_64-linux
+    x86_64-linux: sha256:33705e328d9f740026ce182079e2457639791bcf04a0e4bafbdb2024dd4d6092
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-arm64-macos
+    arm64-macos: sha256:4fe7d4adb9a3ac5258386a9760c48b82c7c1581d2a7b7adf9c971e7580c7687f
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-x86_64-netbsd
+    x86_64-netbsd: sha256:7a03e072088d52bda43c6183d8ddd587e3fd3ffeade698c6eca12ff5b54b9b8a
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-x86_64-macos
+    x86_64-macos: sha256:0363738c56be3deaa127e4392ad07168a6cbb6393bce8142d793adb972e79c55
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-x86_64-openbsd
+    x86_64-openbsd: sha256:4e70532e186653ef426a711996c0d49a99ddcb6dfe67869aadeb7a3c39f90cdb
+    # https://github.com/ocaml/opam/releases/download/2.5.1/opam-2.5.1-x86_64-windows.exe
+    x86_64-windows: sha256:b3e72e15333cbddfce4b70e3b0840c3cf142e6b56bd6f3d6c3cd96f30b7626d7
+  '2.5.2':
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-arm64-linux
+    arm64-linux: sha256:c4106ece84bcb60c68342573d2d6b4f0d6770ee088015c2216adc83d8854dcf9
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-armhf-linux
+    armhf-linux: sha256:8099671a94878be485c5fcaf59a8e9b3c5df7f003f3e1127def97a783069b71d
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-i686-linux
+    i686-linux: sha256:4149e47377fdf864fb0c0c49495874ff9415cb6cb043baa6dbb5cb318c36ce3b
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-ppc64le-linux
+    ppc64le-linux: sha256:adb315b1755f8d49bfaf4185db856c0eba09d71306a15f0a88aefa105189732e
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-riscv64-linux
+    riscv64-linux: sha256:42ba8cafa2775e574566da6d17edeafc685576bcf04e88e2cb3dbb78fbf24dec
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-s390x-linux
+    s390x-linux: sha256:0d6cfe57f9ad4e3a2fcbfe3a73730d2e3494061f89becfcb493772d2af294b0b
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-x86_64-linux
+    x86_64-linux: sha256:edfca2630c373b44b7ee1c2f81cd8dcf67468d0db57d6c02158de553ac63dbd4
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-arm64-macos
+    arm64-macos: sha256:407e53416cfb49b41ce80e6d3c67a3df08df7f5028f407311f457f4e2a19004b
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-x86_64-netbsd
+    x86_64-netbsd: sha256:02d3ceee0f8a448472f2b8f5b105d497610012dd16f075d0a8da7daa4bf61062
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-x86_64-macos
+    x86_64-macos: sha256:9c3fbee04f64f5caf6875697c84bf87092f71e1170b08b2a7bed744ed02e7b2f
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-x86_64-openbsd
+    x86_64-openbsd: sha256:0078fcf682abb554370e109f04515e3232cd0a033090b7d85c83c0e62a083f37
+    # https://github.com/ocaml/opam/releases/download/2.5.2/opam-2.5.2-x86_64-windows.exe
+    x86_64-windows: sha256:51a530f538e86913489b061ac13c6084276e5dc916f5bd5c450883a826f8864c
+  '2.6.0':
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-arm64-linux
+    arm64-linux: sha256:aeaeb4294a9abaa7d37844d9138230125933c648e631da2eec888b5e4ce55bde
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-armhf-linux
+    armhf-linux: sha256:148688d74462076ac1eb7037fb2da7c6333cbe0e32826334b29a0126d33266e8
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-i686-linux
+    i686-linux: sha256:874f1634fdb54abf268fc8ded54c7478444ee26471bc2eb01f7bbe91807e76ae
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-ppc64le-linux
+    ppc64le-linux: sha256:36fbd0af1dda6bbecfc2e2c06f84a56057c3a4d10ea2add6224f91caa2cc88af
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-riscv64-linux
+    riscv64-linux: sha256:05980bfdcd918d948a6440656a88bae839e303edc9f15d3bccd684974e951345
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-s390x-linux
+    s390x-linux: sha256:58b7f36430a854dcd70acddb859c79c71e88fd5f98915afa388229872dad7d02
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-x86_64-linux
+    x86_64-linux: sha256:a59184447f881005dae70b2ae455c3a7e9549834a41c635c49a5a28235eca758
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-arm64-macos
+    arm64-macos: sha256:b57ed6cc082e560063989a285c59786b7c670087da2d317a87e4ba4c7973e71f
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-x86_64-netbsd
+    x86_64-netbsd: sha256:32d1cbd2c554784b9ab65867adaedec77d0c6da1ac05cb7efdd0fa2e55bb86cd
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-x86_64-macos
+    x86_64-macos: sha256:ebf457f96860d7e89e3aa68a8cbee6c8a8569a8f9677918fcf15c29e1873b072
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-x86_64-openbsd
+    x86_64-openbsd: sha256:e98274193a2fd820a58ea21ff86637bc73ffd06f2fa49c844222e7c4e966bac7
+    # https://github.com/ocaml/opam/releases/download/2.6.0/opam-2.6.0-x86_64-windows.exe
+    x86_64-windows: sha256:69cb3078a43e8b9071e064a273573b6f3fffd2ed893da3d5f940842c6a50271e
+  '2.6.1':
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-arm64-linux
+    arm64-linux: sha256:8b24ef2f3f44a31763f54878454fb52afa1f2db7e00abed58b8d4e7ee7e290a6
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-armhf-linux
+    armhf-linux: sha256:c46d89cb1fff3968df4d6f0123741509104250d8911f59beffda361f72803a26
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-i686-linux
+    i686-linux: sha256:8741f1ea1593e0f1623c32af57be741931741765fec77c2d710bca6c2b8b572d
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-ppc64le-linux
+    ppc64le-linux: sha256:c9320355783f40a1fbdc8934426713a2d55a1f706dcf11c962d31b1e4f2f819d
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-riscv64-linux
+    riscv64-linux: sha256:38ea16b9387037c337235a8eff6b88e62c85d49bfff798fc2774e7cb5e9c65e3
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-s390x-linux
+    s390x-linux: sha256:9c2942abbcd887b0e64df317dd078fd19f47b14048d83bcfab306ad1614cc3cc
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-x86_64-linux
+    x86_64-linux: sha256:b533d393a6967150d6ef41cb3d71e147e93ecbabeb59e921aa412c0ae79ebe3d
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-arm64-macos
+    arm64-macos: sha256:3e7f67bda3ba0bf72f597917b17dc337ed5a1bd48224df8b747bb35ce05c569e
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-x86_64-netbsd
+    x86_64-netbsd: sha256:2638ac590717df140f9cd7657b7b18230a5ab3a8d0b7e9166e746e69b8addcd3
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-x86_64-macos
+    x86_64-macos: sha256:c5bb19c813ae9a4317b5ff2845ba52a51c96648c08faa0ecc14900fb61b198c7
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-x86_64-openbsd
+    x86_64-openbsd: sha256:4f740df950c6537a62c2acf7f54300569026061f1735f16fa21dbb10e36e0fd3
+    # https://github.com/ocaml/opam/releases/download/2.6.1/opam-2.6.1-x86_64-windows.exe
+    x86_64-windows: sha256:2548f0592abfa728432c85ef6d08bf97c295c1859ddca61876e33884336c130c
