@@ -38,6 +38,7 @@
     url: '{{ opam_url }}'
     dest: '{{ opam_target }}'
     mode: '755'
+    checksum: '{{ opam_checksum }}'
 
 - name: Linking {{ opam_link }} to {{ opam_target }}
   become: true
